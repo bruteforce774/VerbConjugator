@@ -1,0 +1,13 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse-specific files
+.classpath
+.project
+.settings/
+
+# Package Files
+*.jar
+*.war
+*.ear
